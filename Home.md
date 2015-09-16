@@ -20,3 +20,6 @@ cookie 操作
 https://github.com/marcuswestin/store.js
 可以支持ie6以上不支持localstorage的
 
+### sort-by
+http://cnpmjs.org/package/sort-by
+非常不错的排序插件
